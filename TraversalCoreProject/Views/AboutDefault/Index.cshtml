@@ -1,0 +1,41 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="zxx">
+@await Component.InvokeAsync("AboutDefaultHeadComponent")
+
+
+<body>
+  
+    @await Component.InvokeAsync("DefaultHeaderComponent")
+   
+    
+    @await Component.InvokeAsync("AboutDefaultComponent")
+   
+   
+   
+    <!-- //content-6-->
+    @await Component.InvokeAsync("AboutDefaultGrid")
+    @await Component.InvokeAsync("AboutDefaultStatic")
+  
+    <!-- stats -->
+   
+    <!-- //stats -->
+    <!-- team -->
+    @await Component.InvokeAsync("AboutDefaultOurTeams")
+    
+    <!-- //team -->
+    <!--/w3l-footer-29-main-->
+   @await Component.InvokeAsync("DefaultFooterComponent")
+   
+
+    @await Component.InvokeAsync("AboutDefaultScriptComponent")
+   
+
+</body>
+
+</html>
+

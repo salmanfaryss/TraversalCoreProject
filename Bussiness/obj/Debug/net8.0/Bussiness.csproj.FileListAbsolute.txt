@@ -1,0 +1,17 @@
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\Bussiness.deps.json
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\Bussiness.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\Bussiness.pdb
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfoInputs.cache
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfo.cs
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.csproj.CoreCompileInputs.cache
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\refint\Bussiness.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.pdb
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\ref\Bussiness.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\DataAcces.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\Entities.dll
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\DataAcces.pdb
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\bin\Debug\net8.0\Entities.pdb
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.csproj.AssemblyReference.cache
+C:\Users\salma\source\repos\TraversalCoreProject\Bussiness\obj\Debug\net8.0\Bussiness.csproj.Up2Date

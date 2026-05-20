@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|c:\\users\\salma\\source\\repos\\traversalcoreproject\\traversalcoreproject\\views\\shared\\components\\defaultheadercomponent\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|solutionrelative:traversalcoreproject\\views\\shared\\components\\defaultheadercomponent\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|c:\\users\\salma\\source\\repos\\traversalcoreproject\\traversalcoreproject\\views\\shared\\components\\defaultfootercomponent\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|solutionrelative:traversalcoreproject\\views\\shared\\components\\defaultfootercomponent\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|c:\\users\\salma\\source\\repos\\traversalcoreproject\\traversalcoreproject\\views\\destinationdefault\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|solutionrelative:traversalcoreproject\\views\\destinationdefault\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|c:\\users\\salma\\source\\repos\\traversalcoreproject\\traversalcoreproject\\controllers\\destinationdefaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06266614-2DC1-4E05-A51F-E28656268B33}|TraversalCoreProject\\TraversalCoreProject.csproj|solutionrelative:traversalcoreproject\\controllers\\destinationdefaultcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\Shared\\Components\\DefaultHeaderComponent\\Default.cshtml",
+              "RelativeDocumentMoniker": "TraversalCoreProject\\Views\\Shared\\Components\\DefaultHeaderComponent\\Default.cshtml",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\Shared\\Components\\DefaultHeaderComponent\\Default.cshtml",
+              "RelativeToolTip": "TraversalCoreProject\\Views\\Shared\\Components\\DefaultHeaderComponent\\Default.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T23:55:59.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\Shared\\Components\\DefaultFooterComponent\\Default.cshtml",
+              "RelativeDocumentMoniker": "TraversalCoreProject\\Views\\Shared\\Components\\DefaultFooterComponent\\Default.cshtml",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\Shared\\Components\\DefaultFooterComponent\\Default.cshtml",
+              "RelativeToolTip": "TraversalCoreProject\\Views\\Shared\\Components\\DefaultFooterComponent\\Default.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAEAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T23:53:19.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\DestinationDefault\\Index.cshtml",
+              "RelativeDocumentMoniker": "TraversalCoreProject\\Views\\DestinationDefault\\Index.cshtml",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Views\\DestinationDefault\\Index.cshtml",
+              "RelativeToolTip": "TraversalCoreProject\\Views\\DestinationDefault\\Index.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAJ4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T23:49:34.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DestinationDefaultController.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Controllers\\DestinationDefaultController.cs",
+              "RelativeDocumentMoniker": "TraversalCoreProject\\Controllers\\DestinationDefaultController.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\TraversalCoreProject\\TraversalCoreProject\\Controllers\\DestinationDefaultController.cs",
+              "RelativeToolTip": "TraversalCoreProject\\Controllers\\DestinationDefaultController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T23:49:12.171Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
